@@ -1,20 +1,20 @@
 # Daily market scan (paper trading)
 
-Last run: **2026-12-24**. Runs automatically every weekday after the market closes.
+Last run: **2026-12-25**. Runs automatically every weekday after the market closes.
 
 These are the strategy's signals only. No real orders are placed.
 
 | Ticker | Signal | Price | Confidence | RSI-14 | News sentiment |
 |---|---|---|---|---|---|
-| LRCX | HOLD | $180.08 | 45% | 41.62 | -0.15 |
-| META | HOLD | $732.04 | 40% | 70.72 | +0.06 |
-| AMD | HOLD | $475.64 | 35% | 52.8 | +0.14 |
-| TSM | HOLD | $347.09 | 35% | 41.98 | +0.13 |
-| AVGO | HOLD | $388.94 | 35% | 67.1 | +0.21 |
-| NVDA | HOLD | $134.93 | 25% | 38.19 | -0.01 |
-| GOOGL | HOLD | $289.92 | 25% | 48.8 | +0.04 |
-| MU | HOLD | $773.92 | 25% | 55.32 | +0.10 |
-| ASML | HOLD | $1350.00 | 25% | 53.48 | -0.06 |
-| GLD | HOLD | $329.68 | 25% | 45.66 | +0.01 |
-| AAPL | HOLD | $341.54 | 15% | 41.69 | +0.10 |
-| MSFT | HOLD | $458.91 | 15% | 43.91 | +0.06 |
+| META | BUY | $730.22 | 60% | 76.99 | +0.24 |
+| LRCX | HOLD | $181.28 | 45% | 35.59 | -0.12 |
+| AMD | HOLD | $487.62 | 40% | 49.53 | -0.04 |
+| MSFT | HOLD | $460.21 | 35% | 47.47 | +0.30 |
+| GOOGL | HOLD | $289.42 | 35% | 48.35 | +0.13 |
+| TSM | HOLD | $349.85 | 35% | 40.85 | +0.19 |
+| AVGO | HOLD | $399.65 | 35% | 68.63 | +0.32 |
+| NVDA | HOLD | $140.81 | 25% | 43.56 | -0.06 |
+| MU | HOLD | $771.03 | 25% | 51.05 | -0.07 |
+| ASML | HOLD | $1365.01 | 25% | 49.69 | +0.03 |
+| GLD | HOLD | $331.31 | 25% | 40.44 | -0.09 |
+| AAPL | HOLD | $342.43 | 20% | 45.86 | +0.14 |
